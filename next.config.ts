@@ -1,8 +1,7 @@
 import type { NextConfig } from "next";
+import { withWyw } from "@wyw-in-js/nextjs";
 
-const nextConfig: NextConfig = {
+export default withWyw({
   /* config options here */
   reactStrictMode: true,
-};
-
-export default nextConfig;
+});

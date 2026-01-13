@@ -6,6 +6,9 @@
     "start": "next start"
   },
   "dependencies": {
+    "@linaria/core": "^6.3.0",
+    "@linaria/react": "^6.3.0",
+    "@wyw-in-js/nextjs": "^1.0.4",
     "next": "canary",
     "react": "19.2.3",
     "react-dom": "19.2.3"

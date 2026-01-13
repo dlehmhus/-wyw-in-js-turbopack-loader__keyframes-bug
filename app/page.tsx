@@ -1,4 +1,5 @@
-/** Add your relevant code here for the issue to reproduce */
+import { ExampleComponent } from "./ExampleComponent";
+
 export default function Home() {
-  return null;
+  return <ExampleComponent />;
 }
